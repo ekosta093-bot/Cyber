@@ -1,0 +1,28 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кибер Жесть Арена — компьютерный клуб в Смоленске</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,900&family=Geologica:wght@600;800&family=Onest:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a class="logo" href="#top">КИБЕР ЖЕСТЬ<small>arena</small></a>
+<nav><i id="pill"></i><a href="#top" class="active">Главная</a><a href="#pc">Компьютеры</a><a href="#zones">Залы</a><a href="#price">Тарифы</a><a href="#promo">Акции</a><a href="#contacts">Контакты</a></nav><button id="burger" aria-label="Меню" aria-expanded="false"><i></i><i></i></button></header>
+<section class="hero" id="top"><div class="grid"></div><div class="hud"><i></i><i></i></div><div class="deco"><i></i><i></i></div><div id="core"></div>
+<div class="dock"><a href="#pc" data-pc="0"><b>Standart</b><small>RTX 3060</small></a><a href="#pc" data-pc="1"><b>VIP</b><small>RTX 3080</small></a><a href="#pc" data-pc="2"><b>Super VIP</b><small>RTX 4070 Ti</small></a><a href="#zones" data-zone="3"><b>PlayStation</b><small>Игровая зона PS5</small></a></div><address>Смоленск, ул. 8 Марта, 20А</address>
+<div class="side l"><h1>Кибер Жесть <br>Арена</h1><p>Пространство новых игровых возможностей.</p><div class="ctas"><a class="cta main" href="#pc">Выбрать компьютер <b>→</b></a><a class="cta" href="#zones">Исследовать арену <b>→</b></a></div><a class="book" href="#booking">Забронировать место</a></div>
+<ul class="side r"><li><svg viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg>Современное оборудование</li><li><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5v11H3zM9 20v-6h6v6"/></svg>Игровое пространство</li><li><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l4 2"/></svg>Открыто круглосуточно</li></ul></section>
+<section id="pc"><h2>Наши компьютеры</h2><p>Нажмите на компьютер, чтобы приблизить. Нажмите ещё раз, чтобы разобрать.</p><div id="lab"><div id="scene"></div><div id="names" class="seg"></div>
+<aside hidden><h3 id="vt"></h3><p id="vp"></p><div id="parts"></div><button class="btn" id="assemble">Собрать компьютер</button> <button class="btn" id="close">Все компьютеры</button></aside></div><p class="note">3D-модели условные, не копии корпусов клуба.</p></section>
+<section id="zones"><h2>Залы</h2><div class="seg" id="ztabs"></div><div class="stage" id="stage"><i></i><i></i><i></i><strong id="zbig"></strong><div><h3 id="zname"></h3><p id="ztext"></p><div id="chips"></div><a class="btn" href="#booking">Выбрать место</a></div></div><p class="note">Изображения временные, это не фотографии клуба.</p></section>
+<section id="price"><h2>Тарифы</h2><div class="seg" data-k="hall"><button class="on">Standart</button><button>Standart+</button><button>VIP</button><button>Super VIP</button></div><div class="seg" data-k="day"><button class="on">Будни</button><button>Выходные</button></div><div class="seg" data-k="time"><button class="on">День</button><button>Ночь</button></div>
+<div class="sum"><span id="plabel"></span><b>Уточнить стоимость</b></div><p>Отдельно можно арендовать телевизор, проектор или кинозал.</p></section>
+<section id="promo"><h2>Акции</h2><div class="ring" id="promos"></div></section>
+<section id="tour"><h2>Турниры</h2><div class="past"><span>Завершён · 19–20 декабря 2026</span><h3>CS2 Mix League, соло-чемпионат</h3><p>40 участников, 2 группы, случайные команды, личный рейтинг.</p><b>20 000 ₽</b><p>1 место 12 000 ₽, 2 место 5 000 ₽, 3 место 3 000 ₽</p></div></section>
+<section id="booking"><h2>Бронирование</h2><p class="note">Тестовый режим: заявка никуда не отправляется.</p><form id="book">
+<select name="h"><option>Standart</option><option>Standart+</option><option>VIP</option><option>Super VIP</option><option>TV-зона</option><option>Кинозал</option><option>Lounge</option></select><div id="fields"></div>
+<input type="hidden" name="d"><input type="hidden" name="t" value="18:00">
+<input type="hidden" name="n" value="2">
+<div id="seats"></div><button class="btn">Показать итог</button></form><div id="result" class="sum" hidden></div></section>
+<section id="contacts"><h2>Контакты</h2><p>Смоленск, ул. 8 Марта, 20А<br><a href="mailto:info@cyber-zhest.ru">info@cyber-zhest.ru</a></p>
+<a class="btn" href="tel:+79038900009">+7 (903) 890-00-09</a> <a class="btn" target="_blank" href="https://yandex.ru/maps/?rtext=~Смоленск, улица 8 Марта, 20А">Маршрут</a> <a class="btn" target="_blank" href="https://vk.ru/cyberzest">ВКонтакте</a>
+<iframe title="Карта" loading="lazy" src="https://yandex.ru/map-widget/v1/?text=Смоленск%2C%20улица%208%20Марта%2C%2020А&z=16"></iframe></section>
+<footer>Демонстрационная версия сайта «Кибер Жесть Арена»</footer>
+<dialog id="sheet" aria-label="Выбор"></dialog><script src="app.js"></script>
+</body></html>
